@@ -5,7 +5,7 @@ Ricreazione del classico **Snake II** in stile **Nokia 3330**: schermo LCD a col
 ## Gioca online
 
 - **GitHub Pages:** https://dragodya.github.io/calcolatrice/
-- **PageDrop (backup):** https://pagedrop.dev/s/spqXU9Zv
+- **PageDrop (backup):** https://pagedrop.dev/s/2PxoALXh
 
 Repository: https://github.com/Dragodya/calcolatrice
 
