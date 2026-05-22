@@ -4,9 +4,12 @@ Webapp calcolatrice statica (HTML, CSS, JavaScript). Nessuna dipendenza da insta
 
 ## Link pubblico
 
-**https://pagedrop.dev/s/spqXU9Zv**
+- **GitHub Pages:** https://dragodya.github.io/calcolatrice/
+- **PageDrop (backup):** https://pagedrop.dev/s/spqXU9Zv
 
-Chiunque con questo link può usare la calcolatrice dal browser, senza installare nulla.
+Repository: https://github.com/Dragodya/calcolatrice
+
+Chiunque con questi link può usare la calcolatrice dal browser, senza installare nulla. GitHub Pages può impiegare 1–2 minuti dopo il primo deploy.
 
 ## Uso in locale
 
