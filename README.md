@@ -1,45 +1,61 @@
-# Snake II · Nokia 3330
+# Calcolatrice
 
-Ricreazione del classico **Snake II** in stile **Nokia 3330**: schermo LCD a colori 96×65, tasti 2·4·6·8 e livelli con ostacoli.
+Webapp calcolatrice statica (HTML, CSS, JavaScript). Nessuna dipendenza da installare.
 
-## Gioca online
+## Link pubblico
 
 - **GitHub Pages:** https://dragodya.github.io/calcolatrice/
-- **PageDrop (backup):** https://pagedrop.dev/s/2PxoALXh
+- **PageDrop (backup):** https://pagedrop.dev/s/spqXU9Zv
 
 Repository: https://github.com/Dragodya/calcolatrice
 
-## Controlli
+Chiunque con questi link può usare la calcolatrice dal browser, senza installare nulla. GitHub Pages può impiegare 1–2 minuti dopo il primo deploy.
 
-| Tasto | Azione |
-|-------|--------|
-| `2` `4` `6` `8` o frecce | Direzione |
-| `5` o `Invio` | Avvia / riavvia |
-| `Spazio` o `P` | Pausa |
-| `C` o `Esc` | Nuova partita |
+## Uso in locale
 
-Sul telefono virtuale: pad direzionale, **5** al centro, **C** e **||** sotto lo schermo.
-
-## Regole
-
-- Mangia il quadrato (+10 punti); ogni 50 punti sali di livello e aumenta la velocità.
-- Bonus (+50) compare a volte e scompare dopo pochi secondi.
-- Muri interni compaiono dal livello 2 in su.
-- Sei fuori gioco se colpisci il bordo, un muro o il corpo.
-
-## Sviluppo locale
+Apri `index.html` nel browser, oppure avvia un server locale:
 
 ```powershell
 cd C:\Users\disot\Projects\calcolatrice
 python -m http.server 8080
 ```
 
-Apri [http://localhost:8080](http://localhost:8080).
+Poi visita [http://localhost:8080](http://localhost:8080).
 
-## Pubblicare aggiornamenti
+## Tastiera
+
+| Tasto | Azione |
+|-------|--------|
+| `0`–`9` | Cifre |
+| `+` `-` `*` `/` | Operatori |
+| `Enter` o `=` | Risultato |
+| `Escape` | Cancella tutto (AC) |
+| `Backspace` | Cancella ultima cifra |
+| `,` o `.` | Decimale |
+
+## Aggiornare il link pubblico
+
+Dopo aver modificato i file, riesegui:
 
 ```powershell
 .\deploy.ps1
 ```
 
-Per GitHub Pages, fai push su `master` e attendi 1–2 minuti.
+Il token in `deploy.json` (locale, non committato) serve per aggiornare o rimuovere il sito su PageDrop.
+
+## Pubblicare su GitHub Pages (opzionale)
+
+Con l’account GitHub collegato:
+
+1. Crea un repository su GitHub (es. `calcolatrice`).
+2. Dalla cartella del progetto:
+
+```powershell
+git remote add origin https://github.com/TUO_USERNAME/calcolatrice.git
+git add .
+git commit -m "Aggiunge webapp calcolatrice"
+git push -u origin main
+```
+
+3. Su GitHub: **Settings → Pages → Source**: branch `main`, cartella `/ (root)`.
+4. Il sito sarà disponibile su `https://TUO_USERNAME.github.io/calcolatrice/`.
