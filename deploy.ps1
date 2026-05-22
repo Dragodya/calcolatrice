@@ -1,4 +1,4 @@
-# Pubblica la calcolatrice su PageDrop (URL pubblico)
+# Pubblica Snake su PageDrop (URL pubblico)
 $ErrorActionPreference = "Stop"
 $nodeCandidates = @(
     "node",
